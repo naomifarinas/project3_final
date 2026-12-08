@@ -118,8 +118,6 @@ strong {
   color: var(--color-text);
 }
 
-/* Accessibility */
-
 .skip-link {
   position: absolute;
   top: -100px;
@@ -134,7 +132,6 @@ strong {
   top: 1
 }
 
-/* Editor top bar */
 
 body::before {
   content: "● style-stage / index.html";
@@ -285,7 +282,6 @@ nav a:hover {
   color: var(--color-primary);
 }
 
-/* Main content */
 
 main {
   padding: 1.5rem 1.25rem;
@@ -304,8 +300,6 @@ main section {
   margin-bottom: 3rem;
 }
 
-/* Section numbering */
-
 main h2 {
   counter-increment: section-number;
 }
@@ -320,7 +314,6 @@ main h2::before {
   font-weight: 400;
 }
 
-/* Blockquote */
 
 blockquote {
   margin: 1.5rem 0;
@@ -347,8 +340,6 @@ blockquote p {
   font-size: 0.85rem;
   line-height: 1.65;
 }
-
-/* Modern CSS feature list */
 
 #about section:nth-child(2) ul {
   display: grid;
@@ -383,7 +374,6 @@ blockquote p {
   transform: translateY(-2px);
 }
 
-/* Guidelines */
 
 #guidelines h3 {
   color: var(--color-secondary);
@@ -393,7 +383,6 @@ blockquote p {
   margin-top: 0.5rem;
 }
 
-/* Contribute */
 
 #contribute section:first-child {
   margin-bottom: 1.25rem;
@@ -429,7 +418,6 @@ blockquote p {
   font-weight: 700;
 }
 
-/* Source files */
 
 #files {
   padding: 1.25rem;
@@ -461,7 +449,6 @@ blockquote p {
   content: " ↗";
 }
 
-/* Currently staged style */
 
 .profile {
   margin: 0 1.25rem 1.5rem;
@@ -519,8 +506,6 @@ blockquote p {
 .profile .container > a::after {
   content: " →";
 }
-
-/* Featured styles */
 
 #styles {
   margin: 0 1.25rem 2rem;
@@ -583,7 +568,6 @@ blockquote p {
   content: " →";
 }
 
-/* Footer */
 
 .page-footer {
   padding: 2rem 1.25rem;
@@ -614,7 +598,6 @@ blockquote p {
   margin-bottom: 0;
 }
 
-/* CSS animations */
 
 @keyframes fade-in {
   from {
@@ -637,10 +620,6 @@ blockquote p {
     opacity: 0.65;
   }
 }
-
-/* =====================================
-   Tablet layout
-   ===================================== */
 
 @media (min-width: 48rem) {
 
@@ -683,9 +662,6 @@ blockquote p {
   }
 }
 
-/* =====================================
-   Desktop layout
-   ===================================== */
 
 @media (min-width: 64rem) {
 
@@ -713,14 +689,12 @@ blockquote p {
     column-gap: 1.5rem;
   }
 
-  /* Top application bar */
 
   body::before {
     grid-area: topbar;
     padding-left: 3rem;
   }
 
-  /* Decorative editor sidebar */
 
   body::after {
     content:
@@ -760,7 +734,7 @@ blockquote p {
     pointer-events: none;
   }
 
-  /* Desktop header */
+
 
   header {
     grid-area: header;
@@ -771,7 +745,6 @@ blockquote p {
     font-size: clamp(4.5rem, 6vw, 6rem);
   }
 
-  /* Horizontal navigation */
 
   nav {
     grid-area: nav;
@@ -803,7 +776,7 @@ blockquote p {
     font-size: 0.85rem;
   }
 
-  /* Main reading area */
+ 
 
   main {
     grid-area: main;
@@ -826,8 +799,7 @@ blockquote p {
     font-size: 0.75rem;
   }
 
-  /* Right-side panels */
-
+  
   .profile {
     grid-area: profile;
     margin: 1rem 2rem 1.5rem 0;
@@ -852,7 +824,7 @@ blockquote p {
     width: fit-content;
   }
 
-  /* Desktop footer */
+  
 
   .page-footer {
     grid-area: footer;
@@ -896,7 +868,7 @@ blockquote p {
   }
 }
 
-/* Wide desktop */
+
 
 @media (min-width: 90rem) {
 
@@ -922,7 +894,6 @@ blockquote p {
   }
 }
 
-/* Responsive feature grid */
 
 #about section:nth-child(2) ul {
   grid-template-columns: repeat(
@@ -936,9 +907,7 @@ blockquote p {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
-/* =====================================
-   Reduced motion accessibility
-   ===================================== */
+
 
 @media (prefers-reduced-motion: reduce) {
 
